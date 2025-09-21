@@ -1,0 +1,195 @@
+.todo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #e8dfca;
+}
+
+.todo-box {
+  width: 800px;
+  height: 600px;
+  background-color: #000000;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px;
+  color: #e8dfca;
+  border-radius: 18px;
+  overflow: auto;
+}
+.todo-box .todo-navbar {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 0px;
+}
+.todo-box .todo-navbar .nav-left,
+.todo-box .todo-navbar .nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.todo-box .todo-navbar .nav-left p,
+.todo-box .todo-navbar .nav-right p {
+  color: #e8dfca;
+  text-decoration: none;
+  font-size: 3rem;
+  margin: 0 auto;
+}
+.todo-box .todo-navbar .nav-left p:hover,
+.todo-box .todo-navbar .nav-right p:hover {
+  text-decoration: underline;
+}
+.todo-box .todo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 30px;
+  border: 2px solid #4f46e5; /* any color */
+  width: 40%;
+  gap: 20px;
+  margin-bottom: 30px;
+  border-radius: 18px;
+}
+.todo-box .todo-header .header-text h1 {
+  font-size: 2em;
+  margin: 0 auto;
+}
+.todo-box .todo-header .header-text p {
+  font-size: 0.85rem;
+  margin: 0 auto;
+}
+.todo-box .todo-header .header-image {
+  width: 100px;
+  height: 100px;
+  background: #4f46e5; /* any color */
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.todo-box .todo-header .header-image p {
+  font-size: 2rem;
+  color: white;
+  font-weight: bold;
+}
+
+.input-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.input-section input {
+  width: 280px;
+  height: 25px;
+  border-radius: 14px;
+  border: none;
+  padding: 10px;
+  font-size: 1rem;
+}
+.input-section button {
+  width: 80px;
+  height: 40px;
+  border-radius: 5px;
+  border: none;
+  background-color: #4f46e5; /* any color */
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.input-section button:hover {
+  background-color: #3730a3; /* any color */
+}
+
+.todo-list {
+  width: 100%;
+}
+.todo-list .list-items {
+  display: block;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+.todo-list .list-items .todo-items {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+  padding: 10px;
+}
+.todo-list .list-items .todo-items #todo-item-input {
+  width: 60%;
+  height: 20px;
+  cursor: pointer;
+  height: 25px;
+  border-radius: 14px;
+  border: none;
+  padding: 10px;
+  font-size: 1rem;
+}
+.todo-list .list-items .todo-items .edit-button {
+  width: 80px;
+  height: 40px;
+  border-radius: 5px;
+  border: none;
+  background-color: #4f46e5; /* any color */
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.todo-list .list-items .todo-items .edit-button:hover {
+  background-color: #3730a3; /* any color */
+}
+.todo-list .list-items .todo-items .delete-button {
+  width: 80px;
+  height: 40px;
+  border-radius: 5px;
+  border: none;
+  background-color: red; /* any color */
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.todo-list .list-items .todo-items .delete-button:hover {
+  background-color: darkred; /* any color */
+}
+
+.todo-item-checkbox {
+  display: none;
+}
+
+.todo-item-label {
+  display: block;
+  position: relative;
+  width: 24px;
+  height: 24px;
+  border-radius: 20px;
+  background-color: #e8dfca; /* any color */
+  cursor: pointer;
+}
+
+.todo-item-label::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 20px;
+  height: 20px;
+  border: 2px solid red;
+  border-radius: 50%;
+  margin: 0 auto;
+  transition: all 0.3s ease;
+}
+
+.todo-item-checkbox:checked + .todo-item-label {
+  background-color: red; /* Active background color */
+}/*# sourceMappingURL=todo.css.map */
