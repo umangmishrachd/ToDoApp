@@ -1,0 +1,121 @@
+// .login-background {
+//   height: 100vh;
+//   --bg: linear-gradient(
+//     135deg,
+//     #ff006e 0%,
+//     #8338ec 25%,
+//     #3a86ff 50%,
+//     #06ffa5 75%,
+//     #ffbe0b 100%
+//   );
+//   position: relative;
+//   padding: 80px; /* just for demo spacing */
+//   background: var(--bg);
+//   background-size: 400% 400%;
+//   animation: gradientShift 8s linear infinite;
+// }
+
+// .login-container {
+//   width: 300px;
+//   height: 180px;
+//   border-radius: 14px;
+//   background: white;
+//   border: 10px white solid;
+//   position: relative;
+//   overflow: hidden;
+//   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+// }
+
+// .login-container::before {
+//   content: "";
+//   position: absolute;
+//   inset: 0;
+//   /* reuse the exact same background properties so it visually matches */
+//   background: var(--bg);
+//   background-size: 400% 400%;
+//   background-position: left top; /* choose values that match parent's default */
+//   z-index: 0;
+//   pointer-events: none;
+//   animation: gradientShift 8s linear infinite;
+// }
+
+// .login-form {
+//   background-size: cover;
+//   background-position: center;
+//   width: 50%;
+//   height: 100%;
+//   float: left;
+//   padding: 2rem;
+//   box-sizing: border-box;
+//   background-color: transparent;
+// }
+
+// .login-image {
+//   width: 50%;
+//   height: 100%;
+//   float: right;
+//   background-image: url("../../assets/images/login_logo.svg");
+//   background-size: cover;
+//   background-position: center;
+// }
+
+
+
+
+
+.parent2 {
+  height: 100vh;
+  --bg: linear-gradient(135deg,
+    #ff006e 0%,
+    #8338ec 25%,
+    #3a86ff 50%,
+    #06ffa5 75%,
+    #ffbe0b 100%);
+  position: relative;
+  padding: 80px;         /* just for demo spacing */
+  background: var(--bg);
+  background-size: 400% 400%;
+  animation: gradientShift 8s linear infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Put child somewhere inside the parent */
+.child2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 70%px;
+  height: 70vh;
+  border-radius: 14px;
+  background: white;
+  border: 10px white solid;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+ 
+  
+
+}
+
+/* this ::before duplicates parent's background exactly */
+.child2::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  /* reuse the exact same background properties so it visually matches */
+  background: var(--bg);
+  background-size: 400% 400%;
+  background-position: left top; /* choose values that match parent's default */
+  z-index: 0;
+  pointer-events: none;
+  animation: gradientShift 8s linear infinite;
+
+}
+
+/* content above the pseudo element */
+.child2 .card-content { position: relative; z-index: 1; padding: 16px; }

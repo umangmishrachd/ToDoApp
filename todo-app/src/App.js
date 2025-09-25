@@ -2,6 +2,7 @@ import logo from './logo.svg';
 import './App.css';
 import Todo from './components/todo';
 import "./styles/global.scss"
+import Login from './pages/Login/Login';
 
 
 
@@ -10,6 +11,8 @@ function App() {
     <div className="App">
       
       <Todo />
+      {/* <Login /> */}
+
     </div>
   );
 }

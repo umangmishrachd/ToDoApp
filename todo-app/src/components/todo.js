@@ -48,7 +48,7 @@ const Todo = () => {
       <div className="todo-box">
         {/* Section 1 */}
         <div className="todo-navbar">
-          <h2 className="nav-left">XEROTODO</h2>
+          <h2 className="nav-left">WORKTODO </h2>
           <p className="nav-right"><IoLogIn  /></p>
         </div>
         <div className="todo-header">
@@ -116,14 +116,14 @@ const Todo = () => {
         </div>
       </div>
 
-      <div className="todo-item-slect">
+      {/* <div className="todo-item-slect">
         <input
           type="checkbox"
           className="todo-item-checkbox"
           id="todo-item-checkbox"
         />
         <label className="todo-item-label" htmlFor="todo-item-checkbox"></label>
-      </div>
+      </div> */}
     </div>
   );
 };
